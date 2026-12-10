@@ -42,3 +42,4 @@ bam_ocr_project/
 ├── app.py          # Interactive Streamlit web dashboard
 └── README.md       # Project documentation
 ```
+App deployed on- [https://ocrbam.streamlit.app/](https://ocrbam.streamlit.app/)
